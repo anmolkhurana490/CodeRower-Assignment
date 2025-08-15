@@ -2,6 +2,11 @@
 
 This project is a full-stack web application for managing configuration data. It consists of a Node.js/Express backend (with TypeScript) and a React frontend (with TypeScript and Vite).
 
+## Screenshots
+![alt text](image.png)
+
+---
+
 ## Table of Contents
 - [Features](#features)
 - [Project Structure](#project-structure)
@@ -176,12 +181,6 @@ All code files include comprehensive comments explaining:
 - Inline comments for complex logic
 - Section headers for major code blocks
 - Type annotations with explanations
-
----
-
-## Screenshots
-
-> Add screenshots of the UI here if desired.
 
 ---
 

@@ -3,7 +3,7 @@
 This project is a full-stack web application for managing configuration data. It consists of a Node.js/Express backend (with TypeScript) and a React frontend (with TypeScript and Vite).
 
 ## Screenshots
-![alt text](image.png)
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/b188cef5-bf2f-4516-b672-f182d32d3d80" />
 
 ---
 
